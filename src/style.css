@@ -1,0 +1,141 @@
+/* --- Global Styles --- */
+:root {
+  font-family: 'Helvetica Neue', 'Arial', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --background-color: #2a2a2a; /* Off-black */
+  --text-color: #f0f0f0; /* Milk */
+  --primary-color: #e0e0e0;
+  --border-color: #555;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  /* Add a subtle pixel grid overlay for the background */
+  background-image:
+    linear-gradient(rgba(240, 240, 240, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(240, 240, 240, 0.05) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  /* Add the rabbit head background image */
+  background-image: url('https://i.postimg.cc/ZRQr20fr/IMG-20250809-230304.jpg');
+  background-repeat: no-repeat;
+  background-position: center 15%; /* Position it slightly down from the top */
+  background-size: 400px; /* Control the size of the image */
+  background-attachment: fixed; /* Keep the image in place on scroll */
+}
+
+/* --- Header --- */
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+/* --- Search --- */
+.search-container {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  background-color: #333;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.6em 1em;
+  font-size: 1em;
+}
+
+input[type="text"]::placeholder {
+  color: #888;
+}
+
+/* --- Buttons --- */
+button {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #3c3c3c;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+
+button:hover {
+  border-color: var(--primary-color);
+  background-color: #4a4a4a;
+}
+
+/* --- NFT Container --- */
+#nft-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+#nft-container p {
+    grid-column: 1 / -1; /* Make the text span all columns */
+    font-size: 1.2em;
+    color: #888;
+}
+
+.nft-card {
+  background-color: #3c3c3c;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1rem;
+  transition: transform 0.2s;
+}
+
+.nft-card:hover {
+  transform: translateY(-5px);
+}
+
+.nft-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background-color: #555; /* Placeholder color */
+}
+
+.nft-card h3 {
+  margin: 0.5rem 0 0;
+  font-size: 1em;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
