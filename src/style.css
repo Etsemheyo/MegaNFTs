@@ -6,7 +6,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --background-color: #2a2a2a; /* Off-black */
+  --background-color: #000000; /* Pure Black */
   --text-color: #f0f0f0; /* Milk */
   --primary-color: #e0e0e0;
   --border-color: #555;
@@ -17,11 +17,6 @@ body {
   background-color: var(--background-color);
   color: var(--text-color);
   min-height: 100vh;
-  /* Add a subtle pixel grid overlay for the background */
-  background-image:
-    linear-gradient(rgba(240, 240, 240, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(240, 240, 240, 0.05) 1px, transparent 1px);
-  background-size: 4px 4px;
 }
 
 #app {
@@ -36,9 +31,8 @@ body {
   /* Add the rabbit head background image */
   background-image: url('https://i.postimg.cc/ZRQr20fr/IMG-20250809-230304.jpg');
   background-repeat: no-repeat;
-  background-position: center 15%; /* Position it slightly down from the top */
+  background-position: center center; /* Perfectly centered */
   background-size: 400px; /* Control the size of the image */
-  background-attachment: fixed; /* Keep the image in place on scroll */
 }
 
 /* --- Header --- */
